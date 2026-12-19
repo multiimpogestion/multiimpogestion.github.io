@@ -1,29 +1,27 @@
-MULTIIMPO GESTIÓN
+# MULTIIMPO GESTIÓN
 
 Sistema de gestión comercial de uso interno de MULTIIMPO.
 
-Funciones del sistema
+## Funciones del sistema
 
-Consulta de ventas de Mercado Libre.
+- Consulta de ventas de Mercado Libre.
+- Control de publicaciones y stock.
+- Gestión de precios, descuentos, promociones y cuotas.
+- Análisis de costos y rentabilidad.
+- Generación de informes comerciales.
+- Control de comisiones y gastos de envío.
+- Planificación de compras y reposición de mercadería.
 
-Control de publicaciones y stock.
+## Integración con Mercado Libre
 
-Consulta de precios, descuentos y promociones.
+La integración mediante API permitirá consultar información de nuestras cuentas autorizadas y automatizar la creación y actualización de publicaciones, precios, descuentos, promociones y condiciones de financiación, según las funcionalidades y permisos autorizados por Mercado Libre.
 
-Análisis de costos y rentabilidad.
+Las modificaciones comerciales se realizarán previa aprobación del administrador.
 
-Generación de informes comerciales.
+## Seguridad y privacidad
 
-Control de comisiones y gastos de envío.
+La aplicación es exclusivamente de uso interno y no se ofrece a terceros.
 
-Planificación de compras y reposición de mercadería.
+Se solicitan permisos de lectura y escritura para publicaciones y promociones, y permisos de lectura para métricas, ventas y envíos.
 
-Integración con Mercado Libre
-
-La integración mediante API está destinada a consultar información de nuestras cuentas autorizadas y automatizar procesos administrativos internos.
-
-Seguridad y privacidad
-
-La aplicación es de uso interno y no se ofrece a terceros. La integración se configurará inicialmente con permisos de consulta para las operaciones comerciales.
-
-Esta página presenta el sistema. La integración con la API se encuentra en preparación.
+La integración con la API se encuentra en preparación y está sujeta a la autorización de Mercado Libre.
